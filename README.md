@@ -13,4 +13,4 @@ This repo is focused around Minecraft.
 All rights reserved.
 
 
-Minecraft is an AB register trademark. We are a Minecraft studio, and have nothing to do with the host, Mojang Development AB.
+Minecraft is an AB registered trademark. We are a Minecraft studio, and have nothing to do with the host, Mojang Development AB.
